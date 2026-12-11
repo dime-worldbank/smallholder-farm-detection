@@ -109,6 +109,7 @@
 !/**/Output/**/*.xml
 !/**/Output/**/*.eps
 !/**/Output/**/*.svg
+!/**/Output/**/*.geojson
 
 #######################
 # Include all the files with passwords or tokens here. All files named
