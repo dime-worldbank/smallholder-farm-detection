@@ -97,6 +97,11 @@
 #!/**/*.yml
 #!/**/*.yaml
 
+# geojson
+!/**/*.geojson
+
+# png files
+!/**/*.png
 
 
 #######################
@@ -109,11 +114,6 @@
 !/**/Output/**/*.xml
 !/**/Output/**/*.eps
 !/**/Output/**/*.svg
-!/**/Output/**/*.geojson
-!/**/Output/**/*.png
-!/**/Output/**/*.jpg
-!/**/Output/**/*.jpeg
-!/**/Output/**/*.pdf
 
 #######################
 # Include all the files with passwords or tokens here. All files named
