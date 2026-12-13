@@ -67,7 +67,7 @@ Open the following notebooks and run in order. Each notebook imports from `confi
  
 For labelling training polygons in Google Earth Web, see the [Google Earth Web Guide](https://github.com/dime-worldbank/smallholder-farm-detection/blob/main/ge_guide.md).
  
-For technical details see the `TECHNICAL_README.md`
+For technical details see the [TECHNICAL_README.md](https://github.com/dime-worldbank/smallholder-farm-detection/blob/main/TECHNICAL_README.md)
 
 A **working example** is presented in [`05_working_example.ipynb`](https://github.com/dime-worldbank/smallholder-farm-detection/blob/main/05_working_example.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dime-worldbank/smallholder-farm-detection/blob/main/05_working_example.ipynb) 
 
