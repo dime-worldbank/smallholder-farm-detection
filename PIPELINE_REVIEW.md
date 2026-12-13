@@ -1,6 +1,6 @@
 # Pipeline Review: Landcover Classification vs. RivCross Replication Package
 
-> **Scope of comparison:** `ramarty/landcover-classification` (this repository) vs. `RivCross/ReplicationPackage` (JavaScript GEE scripts).  
+> **Scope of comparison:** `dime-worldbank/smallholder-farm-detection` (this repository) vs. `RivCross/ReplicationPackage` (JavaScript GEE scripts).  
 > Both pipelines classify agricultural land cover using Sentinel-2 imagery and Random Forest models inside Google Earth Engine, but they differ substantially in scope, method, and rigor.
 
 ---

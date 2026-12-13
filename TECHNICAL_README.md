@@ -55,7 +55,7 @@ Note that Satellite Embeddings are produced annually, so each year is represente
    - `create_area_polygons()` — uniform random convex polygons of a target area
    - `create_weighted_square_polygons()` — squares weighted to favour locations near roads and away from dense forest, using OSM roads and the Hansen Global Forest Change dataset
 
-3. **Manual labelling : Class 1 and Class 0 in Google Earth** : polygons can be drawn in Google Earth Web and loaded back in as a `.kml` file. See the [Google Earth Web Tutorial](https://github.com/ramarty/landcover-classification/blob/main/ge_guide.md).
+3. **Manual labelling : Class 1 and Class 0 in Google Earth** : polygons can be drawn in Google Earth Web and loaded back in as a `.kml` file. See the [Google Earth Web Tutorial](https://github.com/dime-worldbank/smallholder-farm-detection/blob/main/ge_guide.md).
 
 ## Notebook 2 : `02_train.ipynb`
 

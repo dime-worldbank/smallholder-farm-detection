@@ -1,9 +1,9 @@
 # Landcover Classification
 
-This repository is aimed at improving processes that are used in landcover classification using remote sensing imagery. It streamlines the workflow by enabling the user to access, process, and utilize geospatial datasets from the Google Earth Engine repository for developing and refining landcover classification models. 
+This repository provides an end-to-end pipeline for mapping smallholder agricultural land cover using Sentinel-2, AlphaEarth embeddings and a Random Forest classifier trained in Google Earth Engine. It covers candidate polygon generation, manual labelling, model training with cross-validation, prediction, and export. The pipeline streamlines the workflow by enabling the user to access, process, and utilize geospatial datasets from the Google Earth Engine repository for developing and refining landcover classification models. 
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
-![Last Commit](https://img.shields.io/github/last-commit/ramarty/landcover-classification)
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)
+![Last Commit](https://img.shields.io/github/last-commit/dime-worldbank/smallholder-farm-detection)
 ![Google Earth Engine](https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?logo=google&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter&logoColor=white)
 
@@ -59,24 +59,26 @@ Open the following notebooks and run in order. Each notebook imports from `confi
  
 | Notebook | What it does | Open |
 |---|---|---|
-| [`01_draw.ipynb`](https://github.com/ramarty/landcover-classification/blob/main/01_draw.ipynb) | Generate candidate sampling locations across the region | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ramarty/landcover-classification/blob/main/01_draw.ipynb) |
-| [`02a_osm_features.ipynb`](https://github.com/ramarty/landcover-classification/blob/main/02a_osm_features.ipynb) | Download roads and water bodies for masking (optional) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ramarty/landcover-classification/blob/main/02a_osm_features.ipynb) |
-| [`02_train.ipynb`](https://github.com/ramarty/landcover-classification/blob/main/02_train.ipynb) | Train and evaluate the Random Forest classifier | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ramarty/landcover-classification/blob/main/02_train.ipynb) |
-| [`03_classify.ipynb`](https://github.com/ramarty/landcover-classification/blob/main/03_classify.ipynb) | Classify new year/region and export the map | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ramarty/landcover-classification/blob/main/03_classify.ipynb) |
-| [`04_plot.ipynb`](https://github.com/ramarty/landcover-classification/blob/main/04_plot.ipynb) | Visualize the classified image | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ramarty/landcover-classification/blob/main/04_plot.ipynb) |
+| [`01_draw.ipynb`](https://github.com/dime-worldbank/smallholder-farm-detection/blob/main/01_draw.ipynb) | Generate candidate sampling locations across the region | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dime-worldbank/smallholder-farm-detection/blob/main/01_draw.ipynb) |
+| [`02a_osm_features.ipynb`](https://github.com/dime-worldbank/smallholder-farm-detection/blob/main/02a_osm_features.ipynb) | Download roads and water bodies for masking (optional) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dime-worldbank/smallholder-farm-detection/blob/main/02a_osm_features.ipynb) |
+| [`02_train.ipynb`](https://github.com/dime-worldbank/smallholder-farm-detection/blob/main/02_train.ipynb) | Train and evaluate the Random Forest classifier | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dime-worldbank/smallholder-farm-detection/blob/main/02_train.ipynb) |
+| [`03_classify.ipynb`](https://github.com/dime-worldbank/smallholder-farm-detection/blob/main/03_classify.ipynb) | Classify new year/region and export the map | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dime-worldbank/smallholder-farm-detection/blob/main/03_classify.ipynb) |
+| [`04_plot.ipynb`](https://github.com/dime-worldbank/smallholder-farm-detection/blob/main/04_plot.ipynb) | Visualize the classified image | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dime-worldbank/smallholder-farm-detection/blob/main/04_plot.ipynb) |
  
-For labelling training polygons in Google Earth Web, see the [Google Earth Web Guide](https://github.com/ramarty/landcover-classification/blob/main/ge_guide.md).
+For labelling training polygons in Google Earth Web, see the [Google Earth Web Guide](https://github.com/dime-worldbank/smallholder-farm-detection/blob/main/ge_guide.md).
  
 For technical details see the `TECHNICAL_README.md`
 
-A **working example** is presented in [`05_working_example.ipynb`](https://github.com/ramarty/landcover-classification/blob/main/05_working_example.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ramarty/landcover-classification/blob/main/05_working_example.ipynb) 
+A **working example** is presented in [`05_working_example.ipynb`](https://github.com/dime-worldbank/smallholder-farm-detection/blob/main/05_working_example.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dime-worldbank/smallholder-farm-detection/blob/main/05_working_example.ipynb) 
+
+The **validation** is presented in [`06_validate.ipynb`](https://github.com/dime-worldbank/smallholder-farm-detection/blob/main/06_validate.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dime-worldbank/smallholder-farm-detection/blob/main/06_validate.ipynb), which benchmarks the RF classifier against Hansen Global Forest Change and Dynamic World on held-out reference polygons. The RF is trained on polygons outside the province of Zambezia and evaluated on held-out polygons in Zambezia. All three products are sampled at the same 30 m Hansen-grid centers, and only locations where all three yield a valid prediction are scored. Metrics reported include crop recall, natural vegetation recall, precision, F1, and accuracy.
  
 ---
  
 ## Requirements
  
 - Google Earth Engine account with a registered Cloud project
-- Python 3.x
+- Python >= 3.9
 - See `requirements.txt` for package dependencies
 ---
  
